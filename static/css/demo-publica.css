@@ -1,0 +1,70 @@
+.demo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.gestion-electoral {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.gestion-electoral > main.gestion-page {
+  flex: 0 0 auto;
+  width: 100%;
+  padding-bottom: 16px;
+}
+
+.demo-footer {
+  display: flex;
+  width: 100%;
+  padding: 0 32px 16px;
+  justify-content: flex-end;
+}
+
+.demo-disclaimer {
+  margin-top: auto;
+  padding: 14px 24px;
+  border-top: 1px solid #d9dee7;
+  background: #e8f1fc;
+  color: #0b3d91;
+  font-size: 14px;
+  text-align: center;
+}
+
+.demo-notice {
+  margin-bottom: 18px;
+}
+
+.demo-only {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.demo-form-feedback {
+  margin-top: 12px;
+}
+
+@media (max-width: 760px) {
+  .demo-footer {
+    padding: 0 16px 16px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px 18px;
+  }
+
+  .demo-actions {
+    width: 100%;
+  }
+
+  .demo-actions .button {
+    flex: 1 1 220px;
+    text-align: center;
+  }
+}

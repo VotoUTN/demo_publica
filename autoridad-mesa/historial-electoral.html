@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Historial Electoral | Voto UTN</title>
+  <link href="../static/css/gestion-electoral.css" rel="stylesheet">
+  <link href="../static/css/gestion-nav.css" rel="stylesheet">
+  <link href="../static/css/interfaz.css" rel="stylesheet">
+  <link href="../static/css/historial-electoral.css" rel="stylesheet">
+  <link href="../static/css/demo-publica.css" rel="stylesheet">
+</head>
+<body class="gestion-electoral">
+  <header class="topbar">
+    <a class="brand" href="../index.html" aria-label="Volver a Voto UTN"><img class="mark" src="../static/img/logo-utn-2.png" alt=""><span class="brand-title"><strong>UTN.<i>BA</i></strong><small>Sistema de Gestión Electoral</small></span></a>
+    <div class="userbox"><strong>Ana Peralta</strong><span>Rol: <b>Autoridad de Mesa</b></span></div>
+  </header>
+  <nav class="gestion-nav" aria-label="Navegación de Autoridad de mesa">
+    <a href="index.html">Inicio</a><a class="active" href="historial-electoral.html" aria-current="page">Historial Electoral</a><a href="justificativos.html">Mis justificativos</a><a href="cambio-sede.html">Cambio de sede</a><a href="asignaciones.html">Mis asignaciones</a><a class="gestion-nav__logout" href="../index.html">Cerrar Sesión</a>
+  </nav>
+  <main class="gestion-page">
+    <section class="hero hero-acciones">
+      <div><h1>Historial Electoral</h1><p>Explorá el registro de tus elecciones y la situación de cada participación.</p></div>
+    </section>
+    <section class="card historial-electoral">
+      <h3>Historial Electoral</h3>
+      <p class="demo-only">Registros ilustrativos. Las denominaciones de estado corresponden a la aplicación.</p>
+      <div class="table-wrap historial-electoral__table-wrap">
+        <table class="historial-electoral__table">
+          <thead><tr><th>Año</th><th>Elección</th><th>Claustro</th><th>Situación</th><th>Justificativo</th></tr></thead>
+          <tbody>
+            <tr><td>2026</td><td>Elección de Consejeros</td><td>Estudiantes</td><td><span class="pill warn request-status">⚠ En Curso - Voto No Registrado</span></td><td></td></tr>
+            <tr><td>2024</td><td>Elección de Consejeros</td><td>Estudiantes</td><td><span class="pill danger request-status">❌ Infractor - Justificación Rechazada</span></td><td><a href="solicitud.html" class="button light small">Ver solicitud</a></td></tr>
+            <tr><td>2022</td><td>Elección de Consejeros</td><td>Estudiantes</td><td><span class="pill ok request-status">✔ Inasistencia Justificada</span></td><td><a href="solicitud.html" class="button light small">Ver solicitud</a></td></tr>
+            <tr><td>2020</td><td>Elección de Consejeros</td><td>Estudiantes</td><td><span class="pill danger request-status">❌ Infractor</span></td><td></td></tr>
+            <tr><td>2018</td><td>Elección de Consejeros</td><td>Estudiantes</td><td><span class="pill ok request-status">✔ Voto Emitido</span></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <div class="notice info">Durante una elección, la ausencia se muestra como «En Curso - Voto No Registrado». La situación cambia según el estado de la elección y del justificativo.</div>
+  </main>
+  <footer class="gestion-page demo-footer"><a href="../index.html" class="button light">Volver al inicio público</a></footer>
+  <aside class="demo-disclaimer" role="note">Elección de demostración: contenido de carácter ilustrativo. No constituye una elección real. • VOTO UTN</aside>
+</body>
+</html>

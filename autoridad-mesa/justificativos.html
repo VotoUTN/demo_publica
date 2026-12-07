@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mis justificativos | Voto UTN</title>
+  <link href="../static/css/gestion-electoral.css" rel="stylesheet">
+  <link href="../static/css/gestion-nav.css" rel="stylesheet">
+  <link href="../static/css/interfaz.css" rel="stylesheet">
+  <link href="../static/css/demo-publica.css" rel="stylesheet">
+  <script src="../static/js/demo-publica.js" defer></script>
+</head>
+
+<body class="gestion-electoral">
+  <header class="topbar">
+    <a class="brand" href="../index.html" aria-label="Volver a Voto UTN"><img class="mark"
+        src="../static/img/logo-utn-2.png" alt=""><span class="brand-title"><strong>UTN.<i>BA</i></strong><small>Sistema
+          de Gestión Electoral</small></span></a>
+    <div class="userbox"><strong>Ana Peralta</strong><span>Rol: <b>Autoridad de Mesa</b></span></div>
+  </header>
+  <nav class="gestion-nav" aria-label="Navegación de Autoridad de mesa">
+    <a href="index.html">Inicio</a><a href="historial-electoral.html">Historial Electoral</a><a class="active"
+      href="justificativos.html" aria-current="page">Mis justificativos</a><a href="cambio-sede.html">Cambio de
+      sede</a><a href="asignaciones.html">Mis asignaciones</a>
+    <a class="gestion-nav__logout" href="../index.html">Cerrar Sesión</a>
+  </nav>
+  <main class="gestion-page">
+    <section class="hero hero-acciones">
+      <div>
+        <h1>Mis justificativos</h1>
+        <p>Consultá las gestiones relacionadas con tu rol de elector y autoridad de mesa.</p>
+      </div>
+    </section>
+    <section class="card form-card">
+      <h2>Presentar justificativo</h2>
+      <p><strong>Elección:</strong> Elección de claustros 2026 · En curso</p>
+      <form data-demo-form>
+        <div class="field" data-campo-justificativo="reclamo_participacion">
+          <div class="form-check"
+            title="Marcá esta opción si votaste y figurás como ausente. No hace falta elegir ausencia ni tipo; adjuntá el comprobante y la Junta revisará el padrón.">
+            <input type="checkbox" name="reclamo_participacion" class="form-check-input"
+              aria-describedby="ayuda_reclamo_participacion" id="id_reclamo_participacion"> <label
+              class="form-check-label" for="id_reclamo_participacion">Voté, pero aparezco como ausente</label>
+          </div>
+          <span class="visually-hidden" id="ayuda_reclamo_participacion">Marcá esta opción si votaste y figurás como
+            ausente. No hace falta elegir ausencia ni tipo; adjuntá el comprobante y la Junta revisará el padrón.</span>
+        </div>
+        <div class="field"><label for="tipo-justificativo">Ausencia a justificar</label><select id="tipo-justificativo"
+            class="select">
+            <option>Inasistencia a votar</option>
+            <option>Inasistencia como autoridad de mesa</option>
+          </select></div>
+        <div class="field"><label for="motivo">Motivo</label><select id="motivo" class="select">
+            <option>Certificado Médico</option>
+            <option>Cuidado de familiar</option>
+            <option>Obligaciones laborales</option>
+            <option>Viaje</option>
+            <option>Otra causa</option>
+          </select></div>
+        <div class="field"><label for="detalle">Comentario</label><textarea id="detalle"
+            placeholder="Describí el motivo de la solicitud"></textarea></div>
+        <div class="field">
+          <label for="adjunto">Documentación (opcional)</label>
+          <input id="adjunto" type="file" class="input" disabled>
+        </div>
+        <div class="footer-actions"><button class="button primary" type="submit">Presentar</button></div>
+      </form>
+    </section>
+    <section class="card">
+      <h2>Historial de justificativos</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Elección</th>
+              <th>Tipo</th>
+              <th>Motivo</th>
+              <th>Estado</th>
+              <th>Fecha</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <td>Elección de Consejeros 2024</td>
+              <td>Ausencia a votar</td>
+              <td>Obligaciones laborales</td>
+              <td><span class="pill danger">Rechazado</span></td>
+              <td>02/10/2024</td>
+            </tr>
+            <tr>
+              <td>Elección de Consejeros 2022</td>
+              <td>Ausencia a votar</td>
+              <td> Enfermedad o accidente</td>
+              <td><span class="pill ok">Aprobado</span></td>
+              <td>10/09/2022</td>
+            </tr>
+            <tr>
+              <td>Elección de Consejeros 2022</td>
+              <td>Ausencia como autoridad de mesa</td>
+              <td> Obligaciones laborales</td>
+              <td><span class="pill ok">Aprobado</span></td>
+              <td>24/04/2022</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="gestion-page demo-footer"><a href="../index.html" class="button light">Volver al inicio público</a>
+  </footer>
+  <aside class="demo-disclaimer" role="note">Elección de demostración: contenido de carácter ilustrativo. No constituye
+    una elección real. • VOTO UTN</aside>
+</body>
+
+</html>

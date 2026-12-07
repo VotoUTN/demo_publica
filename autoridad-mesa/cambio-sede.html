@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cambio de sede | Voto UTN</title>
+  <link href="../static/css/gestion-electoral.css" rel="stylesheet">
+  <link href="../static/css/gestion-nav.css" rel="stylesheet">
+  <link href="../static/css/interfaz.css" rel="stylesheet">
+  <link href="../static/css/demo-publica.css" rel="stylesheet">
+  <script src="../static/js/demo-publica.js" defer></script>
+</head>
+
+<body class="gestion-electoral">
+  <header class="topbar">
+    <a class="brand" href="../index.html" aria-label="Volver a Voto UTN"><img class="mark"
+        src="../static/img/logo-utn-2.png" alt=""><span class="brand-title"><strong>UTN.<i>BA</i></strong><small>Sistema
+          de Gestión Electoral</small></span></a>
+    <div class="userbox"><strong>Ana Peralta</strong><span>Rol: <b>Autoridad de Mesa</b></span></div>
+  </header>
+  <nav class="gestion-nav" aria-label="Navegación de Autoridad de mesa">
+    <a href="index.html">Inicio</a><a href="historial-electoral.html">Historial Electoral</a><a
+      href="justificativos.html">Mis justificativos</a><a class="active" href="cambio-sede.html"
+      aria-current="page">Cambio de sede</a><a href="asignaciones.html">Mis asignaciones</a>
+    <a class="gestion-nav__logout" href="../index.html">Cerrar Sesión</a>
+  </nav>
+  <main class="gestion-page">
+    <section class="hero hero-acciones">
+      <div>
+        <h1>Solicitud de cambio de sede</h1>
+        <p>Pedí el cambio de sede para tu elección publicada.</p>
+      </div>
+    </section>
+    <section class="card management-section">
+      <div class="section-title">
+        <div>
+          <h2>Elección de claustros 2026</h2>
+          <p>Sede actual: <strong>Campus</strong></p>
+          <p>Cierre de solicitudes: 20/05/2026</p>
+        </div>
+      </div>
+      <form data-demo-form>
+        <div class="field"><label for="sede-destino">Sede solicitada</label><select id="sede-destino" class="select">
+            <option>Campus</option>
+            <option>Medrano</option>
+          </select></div>
+        <div class="field"><label for="observacion">Motivo (opcional)</label><textarea id="observacion"
+            placeholder="Motivo de la solicitud"></textarea></div>
+        <div class="footer-actions"><button class="button primary" type="submit">Enviar solicitud</button></div>
+      </form>
+    </section>
+    <section class="card management-section">
+      <div class="section-title">
+        <div>
+          <h2>Historial de solicitudes</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Elección</th>
+              <th>Origen</th>
+              <th>Destino</th>
+              <th>Estado</th>
+              <th>Fecha</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Elección de claustros 2026</td>
+              <td>Campus</td>
+              <td>Medrano</td>
+              <td><span class="pill info">Pendiente de revisión</span></td>
+              <td>18/05/2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="gestion-page demo-footer"><a href="../index.html" class="button light">Volver al inicio público</a>
+  </footer>
+  <aside class="demo-disclaimer" role="note">Elección de demostración: contenido de carácter ilustrativo. No constituye
+    una elección real. • VOTO UTN</aside>
+</body>
+
+</html>

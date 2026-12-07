@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voto UTN | Consulta de Padrón Electoral</title>
+  <link href="static/css/gestion-electoral.css" rel="stylesheet">
+  <link href="static/css/interfaz.css" rel="stylesheet">
+  <link href="static/css/demo-publica.css" rel="stylesheet">
+  <script src="static/js/demo-publica.js" defer></script>
+</head>
+<body class="gestion-electoral">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Voto UTN">
+      <img class="mark" src="static/img/logo-utn-2.png" alt="">
+      <span class="brand-title"><strong>UTN.<i>BA</i></strong><small>Sistema de Gestión Electoral</small></span>
+    </a>
+    <div class="demo-actions" aria-label="Accesos a perfiles de demostración">
+      <a href="elector/index.html" class="button primary">Iniciar sesión como Elector</a>
+      <a href="autoridad-mesa/index.html" class="button light">Iniciar sesión como Autoridad de Mesa</a>
+    </div>
+  </header>
+
+  <main class="gestion-page">
+    <section class="hero">
+      <h1>Consulta de Padrón Electoral</h1>
+      <p>Consultá un ejemplo de la información disponible para una elección en curso.</p>
+    </section>
+
+    <section class="grid-1">
+      <div class="card card-request" id="card-request">
+        <form id="consulta-form">
+          <div class="field">
+            <label for="codigo">DNI / Legajo</label>
+            <input class="input" type="text" id="codigo" autocomplete="off" required>
+          </div>
+          <div class="estado" id="consulta-estado" role="status" aria-live="polite"></div>
+          <div class="div-btn">
+            <button class="button primary" type="submit">Consultar ejemplo</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card card-response" id="card-response" hidden>
+        <h3>Resultado de ejemplo</h3>
+        <div class="datos">
+          <p><strong>Claustro:</strong> <span id="resp-claustro"></span></p>
+          <p><strong>Nombre:</strong> <span id="resp-nombre"></span></p>
+          <p><strong>Apellido:</strong> <span id="resp-apellido"></span></p>
+          <p><strong>DNI:</strong> <span id="resp-dni"></span></p>
+          <p><strong>Sede:</strong> <span id="resp-sede"></span></p>
+          <p><strong>Departamento:</strong> <span id="resp-departamento"></span></p>
+          <p><strong>Mesa:</strong> <span id="resp-mesa"></span></p>
+          <p><strong>Elección:</strong> <span id="resp-eleccion"></span></p>
+        </div>
+        <div class="div-btn">
+          <button class="button primary" id="volver-consulta" type="button">Volver</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <aside class="demo-disclaimer" role="note">Elección de demostración: contenido de carácter ilustrativo. No constituye una elección real. • VOTO UTN</aside>
+</body>
+</html>
