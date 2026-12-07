@@ -12,6 +12,10 @@
   white-space: nowrap;
 }
 
+.gestion-nav[hidden] {
+  display: none;
+}
+
 .gestion-nav a,
 .gestion-nav button,
 .gestion-nav__disabled {
